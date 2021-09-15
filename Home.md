@@ -1,1 +1,15 @@
-Welcome to the ai_boostcamp_lv3 wiki!
+### 피어세션
+
+<details>
+<summary> Week1 </summary>
+<p>
+
+* [Day1]()
+
+</p>
+</details>
+
+
+
+### 팀 회고
+
