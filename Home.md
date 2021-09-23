@@ -4,7 +4,7 @@
 <summary> Week1 </summary>
 <p>
 
-* [Day1]()
+* [Day1](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day1)
 
 </p>
 </details>
