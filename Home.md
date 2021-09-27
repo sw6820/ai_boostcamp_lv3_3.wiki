@@ -13,7 +13,7 @@
 <summary> Week2 </summary>
 <p>
 
-* [Day3]()
+* [Day3](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day3)
 * [Day4]()
 * [Day5]()
 * [Day6]()
