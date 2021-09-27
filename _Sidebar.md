@@ -1,5 +1,6 @@
 ### 피어세션
 
+### 피어세션
 <details>
 <summary> Week1 </summary>
 <p>
@@ -9,16 +10,23 @@
 
 </p>
 </details>
-<summary> Week2 </summary>
+
 <details>
+<summary> Week2 </summary>
 <p>
 
-* [Day1]()
-* [Day2]()
+* [Day3]()
+* [Day4]()
+* [Day5]()
+* [Day6]()
+* [Day7]()
 
 </p>
 </details>
 
+### 팀 회고
+
+* [Week1](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/1week)
 ### 팀 회고
 
 * [Week1](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/1week)
