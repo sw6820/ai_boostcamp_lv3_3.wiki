@@ -16,7 +16,7 @@
 
 ## 공유
 
-다인 : 대회 데이터 EDA 데이터 브리핑 & 논문 공유 https://arxiv.org/pdf/2105.09680.pdf
+- 다인 : 대회 데이터 EDA 데이터 브리핑 & 논문 공유 https://arxiv.org/pdf/2105.09680.pdf
 
 ## 일정
 
