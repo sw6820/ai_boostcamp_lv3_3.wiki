@@ -17,7 +17,7 @@
 * [Day4](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day4)
 * [Day5](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day5)
 * [Day6](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day6)
-* [Day7](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day7)
+* [Day7](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/2week)
 
 </p>
 </details>
