@@ -38,3 +38,4 @@
 ### 팀 회고
 
 * [Week1](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/1week)
+* [Week2](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/2week)
