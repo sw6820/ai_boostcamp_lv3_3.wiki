@@ -1,3 +1,4 @@
+# 20211005(화) 회의록
 ## 질답
 - [데이터](https://aitech2.slack.com/archives/C02EXMXJ9JT/p1633083788001500) 관련 질문
 - f1 score에서 no relation을 뺀 이유? -> [링크](https://aitech2.slack.com/archives/C02FQ22H00K/p1633141720057800) 참고
