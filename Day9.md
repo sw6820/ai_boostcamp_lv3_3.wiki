@@ -5,7 +5,7 @@
 
 ## 대회 실험
 - Data Augmentation - Back Translation, Random Masking, sub-obj간 데이터 바꾸기
-- no relation tagging
+- no_relation tagging
 
 ## 건의 사항
 - 다음 프로젝트부터 깃허브 코드 공유
