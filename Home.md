@@ -28,7 +28,7 @@
 
 * [Day8](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day8)
 * [Day9](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day9)
-* [Day10]()
+* [Day10](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day10)
 * [Day11]()
 
 
