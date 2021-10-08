@@ -24,7 +24,7 @@
 ---
 
 ## 주간 계획
-![reference link](https://cphinf.pstatic.net/mooc/20210924_1/1632478120220TtCfN_PNG/mceclip0.png)
+![reference link](https://files.slack.com/files-tmb/T027SHH7RT3-F02FFCYR43X-dbfb7bef7f/image_720.png)
 
 
 ## 강의 진도 
