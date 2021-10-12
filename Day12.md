@@ -8,7 +8,7 @@
 [tta](https://inspaceai.github.io/2019/12/20/Test_Time_Augmentation_Review/)
 
 ## 일정
-- 10/13(화) : 알고리즘 21시
+- 10/13(수) : 알고리즘 21시
 
 ## 기타
 - github에 제출했던 거 기록 + 제출 시간도 기록
