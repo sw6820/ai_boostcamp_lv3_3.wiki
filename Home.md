@@ -36,13 +36,13 @@
 </details>
 
 <details>
-<summary> Week5 </summary>
+<summary> Week4 </summary>
 <p>
 
 * [Day12](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day12)
 * [Day13](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day13)
 * [Day14](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day14)
-* [Day15](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/week5)
+* [Day15](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/4week)
 
 
 </p>
@@ -53,3 +53,4 @@
 * [Week1](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/1week)
 * [Week2](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/2week)
 * [Week3](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/3week)
+* [Week4](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/4week)
