@@ -1,4 +1,4 @@
-팀 NLP 3조 5week(11th week)
+팀 NLP 3조 4week(11th week)
 ===
 ## 목차
 - [피어 세션](#피어-세션)	
