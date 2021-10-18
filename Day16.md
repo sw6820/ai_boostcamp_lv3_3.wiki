@@ -23,9 +23,12 @@
 - [면접 질문 리스트](https://github.com/bumblebe2/interview/blob/main/VoyagerX/VoyagerX.md)
 - 위에서(인턴)부터 2~3문제씩
 - 내일 준비해올 것:  
-[ ] Gradient Descent란?
-[ ] Sigmoid의 단점은?
-[ ] +a : JPG , sigmoid에 대해서 아는대로 다 (정의, 장단점 등)
+- [ ] Gradient Descent란?
+
+- [ ] Sigmoid의 단점은?
+
+- [ ] +a : JPG , sigmoid에 대해서 아는대로 다 (정의, 장단점 등)
+
 - 다같이 준비해오고, 사다리타기나 랜덤으로 한 명씩 뽑는다
 - 노션이든, 깃이든 서로서로 정리해서 공유하기: 링크를 슬랙에다가 줌 하기 전에 올리기
 
