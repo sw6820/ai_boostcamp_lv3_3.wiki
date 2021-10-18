@@ -52,7 +52,7 @@
 <summary> Week5 </summary>
 <p>
 
-* [Day16]()
+* [Day16](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day16)
 * [Day17]()
 * [Day18]()
 * [Day19]()
