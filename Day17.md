@@ -1,8 +1,9 @@
 # 20211019(화) 회의록
 ## 면접 스터디
 ### 오늘의 주제
-- [Gradient Descent]()
-- [Sigmoid]()
+- [면접 스터디 기록](https://github.com/bumblebe2/interview/blob/main/VoyagerX/team_interview.md)
+- Gradient Descent
+- Sigmoid
 
 ### 내일의 주제
 - Validation 세트, Test 세트의 각각의 역할은?
