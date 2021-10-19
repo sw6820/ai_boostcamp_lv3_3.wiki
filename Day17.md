@@ -1,7 +1,7 @@
 # 20211019(화) 회의록
 ## 면접 스터디
+[면접 스터디 기록](https://github.com/bumblebe2/interview/blob/main/VoyagerX/team_interview.md)
 ### 오늘의 주제
-- [면접 스터디 기록](https://github.com/bumblebe2/interview/blob/main/VoyagerX/team_interview.md)
 - Gradient Descent
 - Sigmoid
 
