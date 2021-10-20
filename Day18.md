@@ -6,7 +6,7 @@
 - Auto Encoder란?
 
 ### 내일의 주제
-- 내일 면접 준비 : Dropout의 효과는?
+- Dropout의 효과는?
 
 ## 공유
 - 다인님 공유
