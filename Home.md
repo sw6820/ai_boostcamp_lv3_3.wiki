@@ -62,7 +62,7 @@
 </details>
 
 <details>
-<summary> Week5 </summary>
+<summary> Week6 </summary>
 <p>
 
 * [Day21](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day21)
