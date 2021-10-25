@@ -1,4 +1,4 @@
-# 2021.10.21.(목) 회의록
+# 2021.10.25.(월) 회의록
 ## 면접 스터디
 [면접 스터디 기록](https://github.com/bumblebe2/interview/blob/main/VoyagerX/team_interview.md)
 
