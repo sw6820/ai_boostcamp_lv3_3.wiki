@@ -3,12 +3,12 @@
 [면접 스터디 기록](https://github.com/bumblebe2/interview/blob/main/VoyagerX/team_interview.md)
 
 ### 오늘의 주제
-- Adam Optimizer의 동작은?
+- [Adam Optimizer](https://s6820w.tistory.com/66)의 동작은?
 
 ### 내일의 주제
 - Batch Normalization의 동작은?
 
-### Word2Vec
+### Adam Optimizer
 - [Adam Optimizer](https://s6820w.tistory.com/66)
 
 ## 알고리즘 스터디
