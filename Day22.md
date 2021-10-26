@@ -12,5 +12,5 @@
 - [Adam Optimizer](https://s6820w.tistory.com/66)
 
 ## 알고리즘 스터디
-- [](https://www.acmicpc.net/problem/) 풀이
+- [김인천씨의 식료품가게 (Large)](https://www.acmicpc.net/problem/12034) 풀이
 
