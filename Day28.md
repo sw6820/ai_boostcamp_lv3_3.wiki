@@ -1,11 +1,11 @@
 ## 공유
-* 진선님 
+* 진선  
 계속 epoch 3에서 멈춤 <- input을 잘못 넣었음
-* 다인님
-data preprocess : 성능 향상
-lstm + roberta : 성능 하락
-cnn 돌리는 중
-* 나영님
+* 다인  
+data preprocess : 성능 향상  
+lstm + roberta : 성능 하락  
+cnn 돌리는 중  
+* 나영  
 dense retriever 하는 중
 
 ## 일정
