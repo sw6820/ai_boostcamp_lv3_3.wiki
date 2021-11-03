@@ -7,7 +7,7 @@ lstm + roberta : 성능 하락
 cnn 돌리는 중  
 * 나영  
 dense retriever 하는 중
-* 민지
+* 민지  
 elasticsearch 환경 설정에서 헤매고 있음
 
 ## 일정
