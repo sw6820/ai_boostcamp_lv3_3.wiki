@@ -87,6 +87,19 @@
 </p>
 </details>
 
+<details>
+<summary> Week8 </summary>
+<p>
+
+* [Day31](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day31)
+* [Day32](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day32)
+* [Day33](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day33)
+* [Day34](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day34)
+* [Day35](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/8week)
+
+</p>
+</details>
+
 ### 팀 회고
 
 * [Week1](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/1week)
@@ -96,3 +109,4 @@
 * [Week5](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/5week)
 * [Week6](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/6week)
 * [Week7](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/7week)
+* [Week8](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/8week)
