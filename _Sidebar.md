@@ -78,11 +78,24 @@
 <summary> Week7 </summary>
 <p>
 
-* [Day21](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day26)
-* [Day22](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day27)
-* [Day23](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day28)
-* [Day24](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day29)
-* [Day25](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/7week)
+* [Day26](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day26)
+* [Day27](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day27)
+* [Day28](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day28)
+* [Day29](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day29)
+* [Day30](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/7week)
+
+</p>
+</details>
+
+<details>
+<summary> Week8 </summary>
+<p>
+
+* [Day31](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day31)
+* [Day32](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day32)
+* [Day33](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day33)
+* [Day34](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day34)
+* [Day35](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/8week)
 
 </p>
 </details>
@@ -96,3 +109,4 @@
 * [Week5](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/5week)
 * [Week6](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/6week)
 * [Week7](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/7week)
+* [Week8](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/8week)
