@@ -100,6 +100,20 @@
 </p>
 </details>
 
+<details>
+<summary> Week9 </summary>
+<p>
+
+* [Day36](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day36)
+* [Day37](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day37)
+* [Day38](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day38)
+* [Day39](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day39)
+* [Day40](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/9week)
+
+</p>
+</details>
+
+
 ### 팀 회고
 
 * [Week1](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/1week)
