@@ -123,4 +123,4 @@
 * [Week6](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/6week)
 * [Week7](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/7week)
 * [Week8](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/8week)
-* [Week8](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/9week)
+* [Week9](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/9week)
