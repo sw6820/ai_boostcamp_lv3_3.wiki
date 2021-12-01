@@ -127,7 +127,7 @@
 </details>
 
 <details>
-<summary> Week10 </summary>
+<summary> Week11 </summary>
 <p>
 
 * [Day46](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day46)
