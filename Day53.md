@@ -2,7 +2,7 @@
 
 ## 공유
 - 최종 프로젝트 방향 논의
-- federated learning 면접준비
+- [federated learning](https://s6820w.tistory.com/101) 면접준비
 
 ## 멘토링
 - 스코프 줄이기
