@@ -156,10 +156,10 @@
 <summary> Week13 </summary>
 <p>
 
-* [Day56](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day51)
-* [Day57](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day52)
-* [Day58](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day53)
-* [Day59](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day54)
+* [Day56](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day56)
+* [Day57](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day57)
+* [Day58](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day58)
+* [Day59](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day59)
 * [Day60](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/12week)
 
 </p>
