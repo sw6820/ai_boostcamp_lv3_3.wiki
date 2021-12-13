@@ -152,6 +152,19 @@
 </p>
 </details>
 
+<details>
+<summary> Week13 </summary>
+<p>
+
+* [Day56](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day51)
+* [Day57](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day52)
+* [Day58](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day53)
+* [Day59](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/Day54)
+* [Day60](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/12week)
+
+</p>
+</details>
+
 ### 팀 회고
 
 * [Week1](https://github.com/sw6820/ai_boostcamp_lv3_3/wiki/1week)
